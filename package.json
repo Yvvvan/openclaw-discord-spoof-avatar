@@ -1,0 +1,21 @@
+{
+  "name": "discord-webhook-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw plugin: send Discord messages through per-channel webhooks with custom username/avatar",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "node -e \"console.log('No build required (runtime TS via jiti).')\""
+  },
+  "keywords": [
+    "openclaw",
+    "discord",
+    "webhook"
+  ],
+  "license": "MIT"
+}

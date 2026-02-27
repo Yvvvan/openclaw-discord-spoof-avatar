@@ -1,0 +1,11 @@
+{
+  "id": "discord-webhook-relay",
+  "name": "Discord Webhook Relay",
+  "description": "Channel plugin that sends outbound messages to Discord webhooks with per-channel persona overrides.",
+  "channels": ["discord-webhook-relay"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
